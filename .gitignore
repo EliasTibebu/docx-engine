@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Example / local generated documents (see src/example.ts)
+out/
+
+# Logs and diagnostics
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE (keep team-shared settings in-repo if you prefer; remove these lines)
+.idea/
+*.swp
+*.swo
+*~
+
+# Test / coverage (if you add later)
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
